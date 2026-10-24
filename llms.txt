@@ -1,0 +1,19 @@
+# ecommerce-key-rotation-go-key-rotation-ecommerce-go-m
+
+> Go service showing zero-downtime checkout key rotation with log search
+
+## What this repository proves
+
+User outcome: A runnable cutover and rollback example for an order pipeline
+Use case: zero-downtime key rotation
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: go
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `account.keys.rotate`
+
+Infrai capabilities used: account.keys.create, account.keys.rotate, account.keys.revoke, logs.search
+Runnable entry points: `main.go`
+Verification sources: `receipt_sender_test.go`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
