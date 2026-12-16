@@ -39,3 +39,7 @@ That's the minimal version. Before running this for real: The details below appl
 **Account & key**
 
 **Ecommerce Key Rotation Go Key Rotation Ecommerce Go M:** One key from the [Infrai console](https://infrai.cc) (Google/GitHub sign-in, **$2 sign-up credit**) covers every capability under one wallet and one bill. Account, credit and limits: `https://docs.infrai.cc.`
+
+## Further reading
+
+- [Small SaaS Centralized Logging: Structured Logs Search Explained for 2026](docs/small-saas-centralized-logging-structured-logs-se-119e1t.md)
